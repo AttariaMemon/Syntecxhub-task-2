@@ -1,0 +1,109 @@
+:root{
+  --bg:#e9eff6;
+  --card:#ffffff;
+  --accent:#007bff;
+  --accent-soft:rgba(0,123,255,0.08);
+  --muted:#536079;
+  --radius:12px;
+  --gap:14px;
+}
+
+.faq-board{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 8px 30px rgba(0,0,0,0.06);
+  padding:22px;
+  display:grid;
+  gap:var(--gap);
+  border:1px solid rgba(0,0,0,0.05);
+}
+
+/* FAQ Item Glow */
+.faq-item{
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid rgba(0,123,255,0.05);
+  background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(245,248,255,0.7));
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.faq-item:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 35px rgba(0,123,255,0.12);
+  border-color:var(--accent);
+}
+
+/* Trigger Styling */
+.faq-trigger{
+  display:flex;
+  align-items:center;
+  width:100%;
+  gap:12px;
+  background:transparent;
+  border:0;
+  padding:16px 18px;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:600;
+  color:#00398a;
+  text-align:left;
+  outline:none;
+  position:relative;
+}
+
+/* Gradient text on open */
+.faq-trigger[aria-expanded="true"]{
+  background:var(--accent-soft);
+  color:var(--accent);
+}
+
+/* Chevron icon animation */
+.faq-trigger .chev{
+  margin-left:auto;
+  transition:transform .32s cubic-bezier(.2,.9,.2,1), color .3s;
+  transform-origin:center;
+  opacity:.75;
+}
+
+.faq-trigger:hover .chev{
+  opacity:1;
+  color:var(--accent);
+}
+
+.faq-trigger[aria-expanded="true"] .chev{
+  transform:rotate(180deg);
+  color:var(--accent);
+}
+
+/* Smooth drop animation */
+.faq-content{
+  padding:0 18px 16px 18px;
+  font-size:14px;
+  color:#1b263b;
+  line-height:1.55;
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:max-height .32s cubic-bezier(.2,.9,.2,1), opacity .25s ease;
+  border-left:2px solid transparent;
+}
+
+/* Glow border when open */
+.faq-content.open{
+  opacity:1;
+  border-left:3px solid var(--accent);
+  animation:fadeIn .35s ease;
+}
+
+/* Fade effect */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(-4px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@media(max-width:640px){
+  body{padding:18px}
+  header h1{font-size:18px}
+  .faq-trigger{font-size:15px;padding:14px}
+  .faq-content{font-size:14px;padding:0 14px 14px}
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ — Collapsible</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Frequently Asked Questions</h1>
+        <p class="muted">Tap a question to reveal the answer. Works with keyboard & screen readers.</p>
+      </div>
+      <div class="muted">Questions: <strong id="count">0</strong></div>
+    </header>
+
+    <section class="faq-board" id="faq" data-accordion="true">
+
+      <!-- FAQ items: duplicate and edit as needed -->
+      <article class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          How do I create an account?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-content" role="region" aria-hidden="true">
+          <p>To create an account, click the “Sign up” button on the top-right, enter your details, and verify your email address. If you sign up with social login (Google/GitHub) we'll import basic profile data to get you started faster.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          What payment methods are accepted?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-content" role="region" aria-hidden="true">
+          <p>We accept major credit cards (Visa, MasterCard, American Express) and PayPal. If you need an alternative (bank transfer or local method), contact support and we'll help you arrange it.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          How can I reset my password?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-content" role="region" aria-hidden="true">
+          <p>Click "Forgot password" on the sign-in page, enter the email tied to your account, and follow the link in the email we send. If the email doesn't arrive within a few minutes, check your spam folder or contact support.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          Is there a mobile app?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-content" role="region" aria-hidden="true">
+          <p>Yes — we offer iOS and Android apps. Visit the App Store or Google Play and search for our product name. Alternatively, use the web app which is fully responsive and works well on mobile devices.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          How do I contact customer support?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-content" role="region" aria-hidden="true">
+          <p>You can contact support from the Help → Contact page in the app or email support@example.com. Provide a brief description and any relevant screenshots to help us resolve the issue faster.</p>
+        </div>
+      </article>
+
+    </section>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
